@@ -102,7 +102,7 @@ docker compose down -v
 
 ### ✅ Backend (NestJS)
 
--   Image: `daonguyen2941/chat-backend:latest`
+-   Image: `daonguyen2941/chat-backend:dev`
 -   Port: `3001`
 -   Github: [Backend](https://github.com/DaoNguyen2941/app-chat-nestjs.git)
 ### ✅ Frontend (React)
